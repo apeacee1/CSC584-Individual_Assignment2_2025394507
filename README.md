@@ -135,6 +135,7 @@ The application uses **Apache Derby (Java DB)**.
 - **Table Name:** `PROFILE`
 - **Database URL:** `jdbc:derby://localhost:1527/StudentProfilesDB`
 - **Database User:** `app`
+- **Database Password:** `app`
 
 The `PROFILE` table stores the following fields:
 
