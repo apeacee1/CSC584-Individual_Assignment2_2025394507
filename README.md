@@ -190,7 +190,16 @@ configuration.
 13. Use Search, Filter, Edit, or Delete to manage the stored student
     profile records.
 
-## 9. Screenshots
+## 9. Application Flow
+
+HTML Form
+→ Servlet
+→ JavaBean
+→ JDBC
+→ Apache Derby Database
+→ JSP Output
+
+## 10. Screenshots
 
 The screenshots below show the main pages and features of the Profile
 Management System. Save the screenshots in the `screenshots` folder
